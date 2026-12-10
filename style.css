@@ -146,3 +146,5 @@ html:lang(zh-CN) .author-key {
     padding-inline: 8px;
   }
 }
+
+.paper + .paper { margin-top: 20px; }
